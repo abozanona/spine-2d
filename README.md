@@ -19,67 +19,52 @@
   </tr>
 </table>
 
-Rigging a 2D character for animation usually means hours of work: cutting the drawing into parts, redrawing what
-hides behind each limb, placing joints, weighting meshes, and only then animating. Spine2D does all of that from a
-description, a layered PSD or an existing Spine project. You then animate the character by writing what it should
-do: *"waves, then jumps for joy"*.
+Bringing a 2D character to life usually takes hours of careful prep before the first frame moves. With Spine2D you
+describe a character, and a few minutes later it's ready to animate. Then you tell it what to do:
+*"waves, then jumps for joy"*.
 
-The result downloads as a **Spine project**, a **GIF** or a **sprite sheet**, ready for a game engine.
+Download the result as a **Spine project**, a **GIF** or a **sprite sheet**, ready for your game.
 
 ---
 
-## What it does
+## ✨ Features
 
-- **Describe it and it gets built.** It draws a reference picture for you to approve, plans the parts (limbs split
-  at every bending joint, eyes and mouth as separate parts), redraws the subject as separated pieces, cuts them out,
-  puts them back together and rigs them.
-- **Import your own art.** PSD layers become parts. Spine projects (meshes, skins and animations) are converted in
-  the browser.
-- **Animate in plain language.** Every animation is a chat: write a prompt, get a version, refine it. Adjust its
-  strength, length and looping.
-- **Fine-tune the rig.** Drag joints, add or remove them by cutting or merging parts, set how soft each joint bends,
-  reorder layers, recut a part's outline, erase, or fill hidden areas.
-- **Skins.** Repaint the same rig in another style.
-- **Many kinds of characters.** Bipeds, quadrupeds, insects, spiders, winged creatures, fish, serpents, blobs and
-  objects, seen from the side, front, three-quarter, back or top-down.
-- **Explore.** Share figures, rate them, comment on them, and remix other people's work.
+### 🪄 Describe it, get a character
+Type what you have in mind, approve the picture, and Spine2D turns it into a character that's ready to move,
+with arms, legs, eyes and mouth that each move on their own.
+
+### 💬 Animate by talking
+Every animation is a conversation. Ask for a walk, a jump or a sneeze, then refine it: *"slower"*, *"bigger
+arms"*, *"make it loop"*.
+
+### 🎨 Bring your own art
+Already have a drawing? Import a layered **PSD** or an existing **Spine** project and start animating straight away.
+
+### 🦴 Fine-tune everything
+Move joints, add new ones, choose how soft each bend is, reorder layers, reshape parts, erase or fill in details.
+You have full control whenever you want it.
+
+### 👕 Skins
+Repaint the same character in a new style or outfit and keep every animation.
+
+### 🐉 Any kind of character
+People, cats, dragons, spiders, fish, snakes, blobs, even cars and desk lamps, seen from the side, the front or
+from above.
+
+### 🌍 A creative community
+Share your characters, rate and comment on others', and remix anything you like in **Explore**.
+
+### 📦 Ready for your game
+Export to **Spine**, **GIF** or **sprite sheets** in one click.
 
 <!-- Screenshots: Build · Adjust · Animate · Export -->
 
-## How it works
+## 💸 Fair pricing
 
-```
- Browser ──▶ Website (Nuxt 4 / Vue 3) ──▶ API (Go) ──▶ Lab (Python)
-                                           │             │
-                                       Database      Figure files, rigs, meshes
-                                       accounts,     image & vision models,
-                                       credit,       animation, exports
-                                       Stripe
-```
+Pay only for what you use, at close to cost. A character with its animations costs about **$1**.
 
-Building a figure from a description takes nine steps:
+---
 
-| # | Step | How |
-|---|---|---|
-| 1 | Reference picture, approved by the user | image model |
-| 2 | Part plan: parts, parents, draw order, view, body type | vision model |
-| 3 | Parts sheet: the subject redrawn as separated parts | image model |
-| 4 | Cut the sheet into pieces | computer vision |
-| 5 | Name each piece and find each part on the picture | vision model |
-| 6 | Place the pieces back on the picture and score the match | computer vision |
-| 7 | Joints from overlaps, soft (mesh-weighted) joints | geometry |
-| 8 | Repaint the parts from the original so it reads as one drawing | image processing |
-| 9 | A first animation | language model |
+**[Try it at spine2d.com →](https://spine2d.com)**
 
-Animations are written by a language model in a compact motion format. They are guided by animation best practices
-(timings, arcs, gaits) and support IK reach, physics on secondary parts (hair, capes, tails) and events. Each one is
-checked automatically before it's shown.
-
-## Pricing philosophy
-
-It's pay as you go and priced as close to cost as possible. A figure with its animations costs about $1, almost all
-of it AI and server costs.
-
-## Author
-
-Built by **[@abozanona](https://github.com/abozanona)**: design, frontend, backend and the rigging pipeline.
+Made by **[@abozanona](https://github.com/abozanona)**
